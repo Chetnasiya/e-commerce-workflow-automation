@@ -1,6 +1,6 @@
 # E-Commerce Order Workflow Automation (n8n)
 
-An n8n automation workflow that reads e-commerce orders from Google Sheets and automatically sends Email and Slack alerts based on the order status.
+An n8n automation workflow that reads e-commerce orders from Google Sheets and automatically sends Email and Slack alerts based on order status.
 
 
 ## How It Works
